@@ -1,1 +1,191 @@
-<!DOCTYPE html>\n<html lang=\"sv\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Skämt Generator - ARTBYSK</title>\n    <link rel=\"stylesheet\" href=\"styles.css\">\n    <style>\n        .joke-container {\n            max-width: 800px;\n            margin: 3rem auto;\n            padding: 0 2rem;\n        }\n\n        .joke-box {\n            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);\n            border: 3px solid #d4af37;\n            border-radius: 15px;\n            padding: 3rem;\n            text-align: center;\n            min-height: 250px;\n            display: flex;\n            flex-direction: column;\n            justify-content: center;\n            align-items: center;\n            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);\n        }\n\n        .joke-text {\n            color: #fff;\n            font-size: 1.4rem;\n            margin-bottom: 2rem;\n            line-height: 1.6;\n            font-weight: 500;\n        }\n\n        .joke-punchline {\n            color: #d4af37;\n            font-size: 1.3rem;\n            margin-top: 1.5rem;\n            font-weight: bold;\n            min-height: 50px;\n        }\n\n        .joke-type {\n            color: #bbb;\n            font-size: 0.9rem;\n            margin-bottom: 1rem;\n            text-transform: uppercase;\n            letter-spacing: 1px;\n        }\n\n        .buttons {\n            display: flex;\n            gap: 1rem;\n            justify-content: center;\n            margin-top: 2rem;\n            flex-wrap: wrap;\n        }\n\n        .joke-btn {\n            background: #d4af37;\n            color: #1a1a1a;\n            border: none;\n            padding: 1rem 2rem;\n            border-radius: 50px;\n            font-weight: bold;\n            font-size: 1rem;\n            cursor: pointer;\n            transition: all 0.3s ease;\n        }\n\n        .joke-btn:hover {\n            background: #b8942a;\n            transform: translateY(-2px);\n            box-shadow: 0 4px 10px rgba(212, 175, 55, 0.3);\n        }\n\n        .joke-btn.secondary {\n            background: transparent;\n            border: 2px solid #d4af37;\n            color: #d4af37;\n        }\n\n        .joke-btn.secondary:hover {\n            background: #d4af37;\n            color: #1a1a1a;\n        }\n\n        .loading {\n            color: #d4af37;\n            font-size: 1.2rem;\n            animation: spin 1s linear infinite;\n        }\n\n        @keyframes spin {\n            0% { transform: rotate(0deg); }\n            100% { transform: rotate(360deg); }\n        }\n\n        .joke-filter {\n            display: flex;\n            justify-content: center;\n            gap: 1rem;\n            margin-bottom: 2rem;\n            flex-wrap: wrap;\n        }\n\n        .filter-btn {\n            padding: 0.6rem 1.2rem;\n            border: 2px solid #d4af37;\n            background: transparent;\n            color: #d4af37;\n            border-radius: 25px;\n            cursor: pointer;\n            font-weight: bold;\n            transition: all 0.3s ease;\n        }\n\n        .filter-btn.active {\n            background: #d4af37;\n            color: #1a1a1a;\n        }\n\n        .filter-btn:hover {\n            background: #d4af37;\n            color: #1a1a1a;\n        }\n\n        .stats {\n            text-align: center;\n            color: #bbb;\n            margin-top: 2rem;\n            font-size: 0.95rem;\n        }\n    </style>\n</head>\n<body>\n    <nav class=\"navbar\">\n        <div class=\"nav-container\">\n            <div class=\"logo\">SK</div>\n            <ul class=\"nav-menu\">\n                <li><a href=\"index.html\">Hem</a></li>\n                <li><a href=\"booking.html\">Bokning</a></li>\n                <li><a href=\"gallery.html\">Galleri</a></li>\n                <li><a href=\"portfolio.html\">Portfolio</a></li>\n                <li><a href=\"about.html\">Om Mig</a></li>\n                <li><a href=\"shop.html\">Butik</a></li>\n                <li><a href=\"jokes.html\" class=\"active\">Skämt</a></li>\n                <li><a href=\"contact.html\">Kontakt</a></li>\n            </ul>\n        </div>\n    </nav>\n\n    <div class=\"page-header\">\n        <h1>😂 Skämt Generator</h1>\n        <p>Skratta tillsammans med AI-genererade skämt</p>\n    </div>\n\n    <div class=\"joke-container\">\n        <div class=\"joke-filter\">\n            <button class=\"filter-btn active\" data-filter=\"all\">Alla Skämt</button>\n            <button class=\"filter-btn\" data-filter=\"general\">Allmänt</button>\n            <button class=\"filter-btn\" data-filter=\"programming\">Programmering</button>\n            <button class=\"filter-btn\" data-filter=\"knock-knock\">Knacka-Knacka</button>\n        </div>\n\n        <div class=\"joke-box\">\n            <div class=\"joke-type\" id=\"jokeType\">Skämt Generator</div>\n            <div class=\"joke-text\" id=\"jokeText\">Klicka på \"Hämta Skämt\" för att börja!</div>\n            <div class=\"joke-punchline\" id=\"jokePunchline\"></div>\n            <div class=\"buttons\">\n                <button class=\"joke-btn\" id=\"getJokeBtn\">🎲 Hämta Skämt</button>\n                <button class=\"joke-btn secondary\" id=\"shareBtn\">📤 Dela</button>\n            </div>\n            <div class=\"stats\">\n                <p>Skämt hämtade: <span id=\"jokeCount\">0</span></p>\n            </div>\n        </div>\n    </div>\n\n    <footer class=\"footer\">\n        <div class=\"footer-content\">\n            <p>&copy; 2026 ARTBYSK Art Studio. Alla rättigheter förbehållna.</p>\n            <p>Email: <a href=\"mailto:artbysk2026@gmail.com\">artbysk2026@gmail.com</a></p>\n        </div>\n    </footer>\n\n    <script src=\"joke-script.js\"></script>\n</body>\n</html>\n
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skämt Generator - ARTBYSK</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .joke-container {
+            max-width: 800px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+        }
+
+        .joke-box {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            border: 3px solid #d4af37;
+            border-radius: 15px;
+            padding: 3rem;
+            text-align: center;
+            min-height: 250px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .joke-text {
+            color: #fff;
+            font-size: 1.4rem;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+            font-weight: 500;
+        }
+
+        .joke-punchline {
+            color: #d4af37;
+            font-size: 1.3rem;
+            margin-top: 1.5rem;
+            font-weight: bold;
+            min-height: 50px;
+        }
+
+        .joke-type {
+            color: #bbb;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .joke-btn {
+            background: #d4af37;
+            color: #1a1a1a;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .joke-btn:hover {
+            background: #b8942a;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(212, 175, 55, 0.3);
+        }
+
+        .joke-btn.secondary {
+            background: transparent;
+            border: 2px solid #d4af37;
+            color: #d4af37;
+        }
+
+        .joke-btn.secondary:hover {
+            background: #d4af37;
+            color: #1a1a1a;
+        }
+
+        .loading {
+            color: #d4af37;
+            font-size: 1.2rem;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .joke-filter {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.6rem 1.2rem;
+            border: 2px solid #d4af37;
+            background: transparent;
+            color: #d4af37;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .filter-btn.active {
+            background: #d4af37;
+            color: #1a1a1a;
+        }
+
+        .filter-btn:hover {
+            background: #d4af37;
+            color: #1a1a1a;
+        }
+
+        .stats {
+            text-align: center;
+            color: #bbb;
+            margin-top: 2rem;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">SK</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Hem</a></li>
+                <li><a href="booking.html">Bokning</a></li>
+                <li><a href="gallery.html">Galleri</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="about.html">Om Mig</a></li>
+                <li><a href="shop.html">Butik</a></li>
+                <li><a href="jokes.html" class="active">Skämt</a></li>
+                <li><a href="contact.html">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1>😂 Skämt Generator</h1>
+        <p>Skratta tillsammans med AI-genererade skämt</p>
+    </div>
+
+    <div class="joke-container">
+        <div class="joke-filter">
+            <button class="filter-btn active" data-filter="all">Alla Skämt</button>
+            <button class="filter-btn" data-filter="general">Allmänt</button>
+            <button class="filter-btn" data-filter="programming">Programmering</button>
+            <button class="filter-btn" data-filter="knock-knock">Knacka-Knacka</button>
+        </div>
+
+        <div class="joke-box">
+            <div class="joke-type" id="jokeType">Skämt Generator</div>
+            <div class="joke-text" id="jokeText">Klicka på "Hämta Skämt" för att börja!</div>
+            <div class="joke-punchline" id="jokePunchline"></div>
+            <div class="buttons">
+                <button class="joke-btn" id="getJokeBtn">🎲 Hämta Skämt</button>
+                <button class="joke-btn secondary" id="shareBtn">📤 Dela</button>
+            </div>
+            <div class="stats">
+                <p>Skämt hämtade: <span id="jokeCount">0</span></p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 ARTBYSK Art Studio. Alla rättigheter förbehållna.</p>
+            <p>Email: <a href="mailto:artbysk2026@gmail.com">artbysk2026@gmail.com</a></p>
+        </div>
+    </footer>
+
+    <script src="joke-script.js"></script>
+</body>
+</html>
