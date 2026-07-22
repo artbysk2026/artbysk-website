@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Butik - ARTBYSK</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">SK</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Hem</a></li>
+                <li><a href="booking.html">Bokning</a></li>
+                <li><a href="gallery.html">Galleri</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="about.html">Om Mig</a></li>
+                <li><a href="shop.html" class="active">Butik</a></li>
+                <li><a href="contact.html">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1>Butik</h1>
+        <p>Konst och Egendesignade Kläder</p>
+    </div>
+
+    <section class="shop-section">
+        <div class="shop-filters">
+            <button class="filter-btn active" data-filter="all">Alla</button>
+            <button class="filter-btn" data-filter="art">Konst</button>
+            <button class="filter-btn" data-filter="clothes">Kläder</button>
+        </div>
+
+        <div class="shop-grid">
+            <!-- Art Products -->
+            <div class="shop-item" data-category="art">
+                <img src="https://via.placeholder.com/250x250?text=Print+1" alt="Art Print 1">
+                <div class="shop-info">
+                    <h3>Geometrisk Print</h3>
+                    <p class="price">299 kr</p>
+                    <p class="description">Vacker geometrisk design i guldtoner</p>
+                    <button class="add-to-cart">Lägg i Varukorg</button>
+                </div>
+            </div>
+
+            <div class="shop-item" data-category="art">
+                <img src="https://via.placeholder.com/250x250?text=Print+2" alt="Art Print 2">
+                <div class="shop-info">
+                    <h3>Street Art Canvas</h3>
+                    <p class="price">599 kr</p>
+                    <p class="description">Färgglad street art på canvas</p>
+                    <button class="add-to-cart">Lägg i Varukorg</button>
+                </div>
+            </div>
+
+            <div class="shop-item" data-category="art">
+                <img src="https://via.placeholder.com/250x250?text=Print+3" alt="Art Print 3">
+                <div class="shop-info">
+                    <h3>Naturinspirerad Litografi</h3>
+                    <p class="price">449 kr</p>
+                    <p class="description">Botanisk design med blommor</p>
+                    <button class="add-to-cart">Lägg i Varukorg</button>
+                </div>
+            </div>
+
+            <!-- Clothing Products -->
+            <div class="shop-item" data-category="clothes">
+                <img src="https://via.placeholder.com/250x250?text=T-Shirt+1" alt="T-Shirt 1">
+                <div class="shop-info">
+                    <h3>ARTBYSK T-Shirt</h3>
+                    <p class="price">349 kr</p>
+                    <p class="description">Bekväm bomull med SK-logotyp</p>
+                    <button class="add-to-cart">Lägg i Varukorg</button>
+                </div>
+            </div>
+
+            <div class="shop-item" data-category="clothes">
+                <img src="https://via.placeholder.com/250x250?text=Hoodie+1" alt="Hoodie 1">
+                <div class="shop-info">
+                    <h3>Street Art Hoodie</h3>
+                    <p class="price">599 kr</p>
+                    <p class="description">Varm hoodie med street art design</p>
+                    <button class="add-to-cart">Lägg i Varukorg</button>
+                </div>
+            </div>
+
+            <div class="shop-item" data-category="clothes">
+                <img src="https://via.placeholder.com/250x250?text=Cap+1" alt="Cap 1">
+                <div class="shop-info">
+                    <h3>ARTBYSK Keps</h3>
+                    <p class="price">249 kr</p>
+                    <p class="description">Stilig keps med broderad logotyp</p>
+                    <button class="add-to-cart">Lägg i Varukorg</button>
+                </div>
+            </div>
+
+            <div class="shop-item" data-category="clothes">
+                <img src="https://via.placeholder.com/250x250?text=Bag+1" alt="Bag 1">
+                <div class="shop-info">
+                    <h3>Konst Väska</h3>
+                    <p class="price">449 kr</p>
+                    <p class="description">Robust väska med ARTBYSK design</p>
+                    <button class="add-to-cart">Lägg i Varukorg</button>
+                </div>
+            </div>
+
+            <div class="shop-item" data-category="clothes">
+                <img src="https://via.placeholder.com/250x250?text=Socks+1" alt="Socks 1">
+                <div class="shop-info">
+                    <h3>Design Strumpor</h3>
+                    <p class="price">99 kr</p>
+                    <p class="description">Färgfulla strumpor med unika mönster</p>
+                    <button class="add-to-cart">Lägg i Varukorg</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cart-section">
+        <h2>Din Varukorg</h2>
+        <div id="cart" class="cart-container">
+            <p>Din varukorg är tom</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 ARTBYSK Art Studio. Alla rättigheter förbehållna.</p>
+            <p>Email: <a href="mailto:artbysk2026@gmail.com">artbysk2026@gmail.com</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

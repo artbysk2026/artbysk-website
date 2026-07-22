@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galleri - ARTBYSK</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">SK</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Hem</a></li>
+                <li><a href="booking.html">Bokning</a></li>
+                <li><a href="gallery.html" class="active">Galleri</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="about.html">Om Mig</a></li>
+                <li><a href="shop.html">Butik</a></li>
+                <li><a href="contact.html">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1>Galleri</h1>
+        <p>Utforska olika stilar och teman</p>
+    </div>
+
+    <section class="gallery-section">
+        <div class="gallery-tabs">
+            <button class="tab-btn active" data-filter="all">Alla</button>
+            <button class="tab-btn" data-filter="allmant">Allmänt</button>
+            <button class="tab-btn" data-filter="graffitti">Graffitti</button>
+            <button class="tab-btn" data-filter="streetart">Street Art</button>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item" data-category="streetart">
+                <img src="https://via.placeholder.com/300x300?text=Street+Art+1" alt="Street Art 1">
+                <div class="gallery-overlay">
+                    <h3>Urban Expression</h3>
+                    <p>Dynamisk street art</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="graffitti">
+                <img src="https://via.placeholder.com/300x300?text=Graffitti+1" alt="Graffitti 1">
+                <div class="gallery-overlay">
+                    <h3>Färgglad Graffitti</h3>
+                    <p>Levande och energisk</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="allmant">
+                <img src="https://via.placeholder.com/300x300?text=General+1" alt="General 1">
+                <div class="gallery-overlay">
+                    <h3>Naturinspirerad</h3>
+                    <p>Mjuk och harmonisk</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="streetart">
+                <img src="https://via.placeholder.com/300x300?text=Street+Art+2" alt="Street Art 2">
+                <div class="gallery-overlay">
+                    <h3>Geometrisk Design</h3>
+                    <p>Modern och minimalistisk</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="graffitti">
+                <img src="https://via.placeholder.com/300x300?text=Graffitti+2" alt="Graffitti 2">
+                <div class="gallery-overlay">
+                    <h3>Vild Stil</h3>
+                    <p>Kreativ och fri</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="allmant">
+                <img src="https://via.placeholder.com/300x300?text=General+2" alt="General 2">
+                <div class="gallery-overlay">
+                    <h3>Botaniska Motiv</h3>
+                    <p>Levande växtvärlden</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 ARTBYSK Art Studio. Alla rättigheter förbehållna.</p>
+            <p>Email: <a href="mailto:artbysk2026@gmail.com">artbysk2026@gmail.com</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

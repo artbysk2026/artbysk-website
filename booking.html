@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bokning - ARTBYSK</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">SK</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Hem</a></li>
+                <li><a href="booking.html" class="active">Bokning</a></li>
+                <li><a href="gallery.html">Galleri</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="about.html">Om Mig</a></li>
+                <li><a href="shop.html">Butik</a></li>
+                <li><a href="contact.html">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1>Boka en Väggmålning</h1>
+        <p>Förvandla ditt rum med professionell konst</p>
+    </div>
+
+    <section class="booking-info">
+        <div class="info-container">
+            <h2>Vi Malar För:</h2>
+            <div class="clients-grid">
+                <div class="client-type">🏫 Skolor</div>
+                <div class="client-type">📚 Bibliotek</div>
+                <div class="client-type">🏢 Företag</div>
+                <div class="client-type">🏠 Privatpersoner</div>
+            </div>
+            <h3>Teman Vi Arbetar Med:</h3>
+            <ul class="themes-list">
+                <li><strong>Street Art & Graffitti:</strong> Modern urban konst med energi och färg</li>
+                <li><strong>Geometriska Mönster:</strong> Cirklar, halvmånar, diagonala linjer och färgfält</li>
+                <li><strong>Naturinspirerade Motiv:</strong> Träd, berg, blomster, moln och solnedgångar</li>
+                <li><strong>Ton-i-Ton Effekter:</strong> Elegant och sofistikerad design</li>
+                <li><strong>Botaniska Motiv:</strong> Levande växter och blomster</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="booking-form-section">
+        <h2>Bokningsformulär</h2>
+        <form class="booking-form" id="bookingForm">
+            <div class="form-group">
+                <label for="name">Namn *</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Telefon</label>
+                <input type="tel" id="phone" name="phone">
+            </div>
+
+            <div class="form-group">
+                <label for="type">Typ av Klient *</label>
+                <select id="type" name="type" required>
+                    <option value="">Välj typ</option>
+                    <option value="Skola">Skola</option>
+                    <option value="Bibliotek">Bibliotek</option>
+                    <option value="Företag">Företag</option>
+                    <option value="Privatperson">Privatperson</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="theme">Tematema *</label>
+                <select id="theme" name="theme" required>
+                    <option value="">Välj tema</option>
+                    <option value="Street Art">Street Art & Graffitti</option>
+                    <option value="Geometriska Mönster">Geometriska Mönster</option>
+                    <option value="Naturinspirerad">Naturinspirerad Konst</option>
+                    <option value="Ton-i-Ton">Ton-i-Ton Effekter</option>
+                    <option value="Botanisk">Botaniska Motiv</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="location">Plats/Adress *</label>
+                <input type="text" id="location" name="location" placeholder="Där väggmålningen ska vara" required>
+            </div>
+
+            <div class="form-group">
+                <label for="roomSize">Väggstorlek (ungefär) *</label>
+                <select id="roomSize" name="roomSize" required>
+                    <option value="">Välj storlek</option>
+                    <option value="Liten (under 5m2)">Liten (under 5m²)</option>
+                    <option value="Medel (5-15m2)">Medel (5-15m²)</option>
+                    <option value="Stor (15-30m2)">Stor (15-30m²)</option>
+                    <option value="Mycket stor (över 30m2)">Mycket stor (över 30m²)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="description">Beskrivning av Dina Önskemål *</label>
+                <textarea id="description" name="description" rows="6" placeholder="Beskriv din vision, färger, stil och vad du vill se på väggmålningen" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="timeline">Önskad Tidplan</label>
+                <input type="text" id="timeline" name="timeline" placeholder="T.ex. Januari 2026">
+            </div>
+
+            <button type="submit" class="submit-btn">Skicka Bokningsförfrågan</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 ARTBYSK Art Studio. Alla rättigheter förbehållna.</p>
+            <p>Email: <a href="mailto:artbysk2026@gmail.com">artbysk2026@gmail.com</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

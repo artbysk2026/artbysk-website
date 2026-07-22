@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - ARTBYSK</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">SK</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Hem</a></li>
+                <li><a href="booking.html">Bokning</a></li>
+                <li><a href="gallery.html">Galleri</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="about.html">Om Mig</a></li>
+                <li><a href="shop.html">Butik</a></li>
+                <li><a href="contact.html" class="active">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1>Kontakt</h1>
+        <p>Få i Kontakt Med Mig</p>
+    </div>
+
+    <section class="contact-section">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Kontaktinformation</h2>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <h3>📧 Email</h3>
+                        <p><a href="mailto:artbysk2026@gmail.com">artbysk2026@gmail.com</a></p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>🎨 ARTBYSK - Art Studio</h3>
+                        <p>Väggmålningar & Konstverk</p>
+                    </div>
+                </div>
+
+                <div class="business-card">
+                    <div class="card-header">Visitkort</div>
+                    <div class="card-content">
+                        <h4>ARTBYSK</h4>
+                        <p><strong>Art Studio</strong></p>
+                        <p style="margin-top: 15px;">📧 artbysk2026@gmail.com</p>
+                        <p>🎨 Väggmålningar • Konst • Design</p>
+                        <p style="margin-top: 10px; font-size: 0.9em; color: #d4af37;">"Förvandla dina rum med professionell konst"</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <h2>Skicka Ett Meddelande</h2>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="contactName">Namn *</label>
+                        <input type="text" id="contactName" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactEmail">Email *</label>
+                        <input type="email" id="contactEmail" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Ämne *</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactMessage">Meddelande *</label>
+                        <textarea id="contactMessage" name="message" rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Skicka Meddelande</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 ARTBYSK Art Studio. Alla rättigheter förbehållna.</p>
+            <p>Email: <a href="mailto:artbysk2026@gmail.com">artbysk2026@gmail.com</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
